@@ -1,0 +1,10 @@
+
+task_id,task_name,owner,start_date,due_date,status,priority,progress
+1,Requirement Analysis,Rahul,2026-12-20,2026-12-24,Completed,High,100
+2,Design Approval,Amit,2026-12-21,2026-12-27,In Progress,High,60
+3,Database Development,Neha,2026-12-22,2026-12-29,In Progress,High,40
+4,API Integration,Priya,2026-12-25,2026-12-31,Not Started,Medium,0
+5,Testing,Rohit,2026-12-27,2027-01-03,Not Started,Medium,0
+6,Deployment,Ankit,2026-12-28,2027-01-05,Not Started,High,0
+7,Documentation,Meera,2026-12-22,2026-12-26,In Progress,Low,30
+8,User Acceptance Testing,Karan,2026-12-26,2027-01-04,Not Started,High,0
